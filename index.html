@@ -112,6 +112,11 @@ footer .script{color:#fff;font-size:34px}footer a{color:#fff}
 @media(max-width:620px){body{font-size:16px}.wrap{padding:0 18px}.nav{height:64px}.brand img{height:38px}.brand span{font-size:25px}
 .hero{padding:30px 0 46px}section{padding:56px 0}.grid3,.pg,.steps,.tabs{grid-template-columns:1fr}.btn.s{padding:9px 16px;font-size:14px}.free{padding:32px 20px}.partner{padding:24px 18px}.cta .btn{width:100%;text-align:center}}
 @media(max-width:420px){.brand{gap:8px}.brand img{height:30px}.brand span{font-size:20px}.btn.s{padding:7px 12px;font-size:13px}}
+
+/* stripe checkout buttons */
+.price .pay{margin-top:18px}
+.pay-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.pay-row .pay-note{flex-basis:100%;text-align:center;font-size:15px;margin:0}
 </style>
 </head>
 <body>
@@ -171,10 +176,10 @@ footer .script{color:#fff;font-size:34px}footer a{color:#fff}
 </div></div></section>
 
 <section class="soft" id="pricing"><div class="wrap">
-<div class="sh"><h2 class="script">Simple pricing</h2><p>From January 2027. Prices are in Australian dollars, and invoices are sent by email.</p></div>
+<div class="sh"><h2 class="script">Simple pricing</h2><p>From January 2027. Prices are in Australian dollars. Pay instantly with secure Stripe Checkout, or ask us for a yearly invoice.</p></div>
 <div class="pg">
-<div class="price f"><span class="tag">Single home</span><h3>Yearly</h3><div class="amt">A$129<small> /year</small></div><p>Per home, yearly.</p></div>
-<div class="price"><h3>Groups</h3><div class="amt">A$99<small> /home /year</small></div><p>Per home, yearly, for 2 or more homes in the same group.</p></div>
+<div class="price f"><span class="tag">Single home</span><h3>Yearly</h3><div class="amt">A$129<small> /year</small></div><p>Per home, yearly.</p><p class="pay"><a class="btn" href="https://buy.stripe.com/14A28tfJj8s55pR7UI4Ja00" target="_blank" rel="noopener">Pay A$129/yr — Single Home</a></p></div>
+<div class="price"><h3>Groups</h3><div class="amt">A$99<small> /home /year</small></div><p>Per home, yearly, for 2 or more homes in the same group.</p><p class="pay"><a class="btn o" href="https://buy.stripe.com/4gM3cxfJjcIlcSj3Es4Ja01" target="_blank" rel="noopener">Pay A$99/yr per home — Group Licence</a></p></div>
 </div>
 <p style="text-align:center;margin-top:22px;font-size:16px">Looking after more than one home? <a href="/group-licence/" style="color:var(--purple-d);font-weight:600">See the group site licence</a> — one library, one invoice.</p>
 <p style="text-align:center;margin-top:10px;font-size:16px">Want the Outcome 7.1 evidence kit too? <a href="/facility-toolkit/" style="color:var(--purple-d);font-weight:600">See the Luxe Facility Toolkit</a> — A$1,490 per facility per year.</p>
@@ -195,7 +200,7 @@ footer .script{color:#fff;font-size:34px}footer a{color:#fff}
 
 <section class="soft" id="faq"><div class="wrap">
 <div class="sh"><h2 class="script">Questions</h2></div>
-<div class="faq"><details><summary>Who is it for?</summary><p>Activity coordinators, lifestyle teams and managers in aged-care homes who want a month of activities planned without the weekly scramble.</p></details><details><summary>Can I try it first?</summary><p>Yes. Request the free December sample and you'll receive it by email.</p></details><details><summary>What do I need to run it?</summary><p>A printer, or a TV or screen for the slides. The packs are ready to print or play.</p></details><details><summary>Is it suitable for residents living with dementia?</summary><p>Activities are marked with three levels and simple icons, so you can pick what suits each resident. Your team knows your residents best, so the pack is a tool to support your own judgement.</p></details><details><summary>How do I pay?</summary><p>We email a yearly invoice: A$129 per home, or A$99 per home for 2 or more homes in the same group.</p></details><details><summary>Can I stop any time?</summary><p>Yes. Just let us know by email.</p></details><details><summary>Do you need any resident information?</summary><p>No. We never ask for resident names or details, and please don't send any through the sample form.</p></details><details><summary>Who is behind it?</summary><p>Luxe Years Co, an Australian business based in Melbourne. We create beautiful, practical activity packs and we love hearing from activity teams.</p></details></div></div></section>
+<div class="faq"><details><summary>Who is it for?</summary><p>Activity coordinators, lifestyle teams and managers in aged-care homes who want a month of activities planned without the weekly scramble.</p></details><details><summary>Can I try it first?</summary><p>Yes. Request the free December sample and you'll receive it by email.</p></details><details><summary>What do I need to run it?</summary><p>A printer, or a TV or screen for the slides. The packs are ready to print or play.</p></details><details><summary>Is it suitable for residents living with dementia?</summary><p>Activities are marked with three levels and simple icons, so you can pick what suits each resident. Your team knows your residents best, so the pack is a tool to support your own judgement.</p></details><details><summary>How do I pay?</summary><p>Pay instantly with secure Stripe Checkout — <a href="https://buy.stripe.com/14A28tfJj8s55pR7UI4Ja00" target="_blank" rel="noopener" style="color:var(--purple-d);font-weight:600">Single Home A$129/yr</a> or <a href="https://buy.stripe.com/4gM3cxfJjcIlcSj3Es4Ja01" target="_blank" rel="noopener" style="color:var(--purple-d);font-weight:600">Group Licence A$99/yr per home</a> — or, if you prefer, we can email you a yearly invoice: A$129 per home, or A$99 per home for 2 or more homes in the same group.</p></details><details><summary>Can I stop any time?</summary><p>Yes. Just let us know by email.</p></details><details><summary>Do you need any resident information?</summary><p>No. We never ask for resident names or details, and please don't send any through the sample form.</p></details><details><summary>Who is behind it?</summary><p>Luxe Years Co, an Australian business based in Melbourne. We create beautiful, practical activity packs and we love hearing from activity teams.</p></details></div></div></section>
 
 <div class="bar"><i style="background:var(--purple)"></i><i style="background:var(--mint)"></i><i style="background:var(--orange)"></i><i style="background:var(--yellow)"></i><i style="background:var(--pink)"></i><i style="background:var(--sky)"></i></div>
 <footer><div class="wrap fg">
