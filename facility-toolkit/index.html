@@ -109,6 +109,16 @@ footer .script{color:#fff;font-size:34px}footer a{color:#fff}
 .price .pay{margin-top:18px}
 .pay-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:24px}
 .pay-row .pay-note{flex-basis:100%;text-align:center;font-size:15px;margin:0}
+
+/* 2027 price ladder */
+.pg.price-ladder{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1080px;gap:24px}
+.price-ladder .price{display:flex;flex-direction:column;padding:32px 20px;min-width:0}
+.price-ladder .amt{font-size:38px}
+.price-ladder .amt small{font-size:15px}
+.price-ladder .pay{margin-top:auto;padding-top:22px;display:flex;justify-content:center}
+.price-ladder .pay .btn{width:100%;padding:12px 12px;text-align:center;line-height:1.35;font-size:15px}
+@media(max-width:960px){.pg.price-ladder{grid-template-columns:minmax(0,1fr);max-width:480px}}
+.pay-row .btn{text-align:center;max-width:100%}
 </style>
 <style>
 .skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--ink);color:#fff;padding:12px 18px;border-radius:0 0 12px 0;font-weight:600;text-decoration:none}.skip:focus{left:0}
@@ -126,6 +136,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .steps4{grid-template-columns:repeat(4,1fr)}
 @media(max-width:960px){.steps4{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.steps4{grid-template-columns:1fr}.ptable th,.ptable td{padding:12px 12px;font-size:15px}}
+
+/* 2027 price ladder */
+.pg.price-ladder{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1080px;gap:24px}
+.price-ladder .price{display:flex;flex-direction:column;padding:32px 20px;min-width:0}
+.price-ladder .amt{font-size:38px}
+.price-ladder .amt small{font-size:15px}
+.price-ladder .pay{margin-top:auto;padding-top:22px;display:flex;justify-content:center}
+.price-ladder .pay .btn{width:100%;padding:12px 12px;text-align:center;line-height:1.35;font-size:15px}
+@media(max-width:960px){.pg.price-ladder{grid-template-columns:minmax(0,1fr);max-width:480px}}
+.pay-row .btn{text-align:center;max-width:100%}
 </style>
 <style>
 .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
@@ -138,6 +158,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .ticks{list-style:none;margin:0;padding:0}.ticks li{padding-left:30px;position:relative;margin-bottom:12px}
 .ticks li:before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:var(--mint)}
 @media(max-width:960px){.shots{grid-template-columns:1fr 1fr}.mapg,.cmp{grid-template-columns:1fr}}
+
+/* 2027 price ladder */
+.pg.price-ladder{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1080px;gap:24px}
+.price-ladder .price{display:flex;flex-direction:column;padding:32px 20px;min-width:0}
+.price-ladder .amt{font-size:38px}
+.price-ladder .amt small{font-size:15px}
+.price-ladder .pay{margin-top:auto;padding-top:22px;display:flex;justify-content:center}
+.price-ladder .pay .btn{width:100%;padding:12px 12px;text-align:center;line-height:1.35;font-size:15px}
+@media(max-width:960px){.pg.price-ladder{grid-template-columns:minmax(0,1fr);max-width:480px}}
+.pay-row .btn{text-align:center;max-width:100%}
 </style>
 </head>
 <body>
@@ -202,10 +232,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 <div class="sh"><h2 class="script">Simple pricing</h2><p>Two different products. Choose the one that fits.</p></div>
 <div class="cmp">
 <div class="price f"><span class="tag">This page</span><h3>Luxe Facility Toolkit</h3><div class="amt">A$1,490<small> /facility /year</small></div><p>One yearly licence per facility: the monthly packs, plus the Outcome 7.1 evidence kit and tick-and-go records, as a self-serve toolkit for that home.</p></div>
-<div class="price"><h3>Monthly packs only</h3><div class="amt">A$99<small> /home /year</small></div><p>Group site licence for 2 or more homes, on one invoice — or A$129 a year for a single home. The monthly packs only. <a href="/group-licence/" style="color:var(--purple-d);font-weight:600">See the group site licence</a>.</p></div>
+<div class="price"><h3>Monthly packs only</h3><div class="amt">A$99<small> /home /year</small></div><p>A$99 per home per year for 2 or more homes, on one invoice — or A$149 a year, or A$79 a month, for a single home. The monthly packs only. <a href="/group-licence/" style="color:var(--purple-d);font-weight:600">See the group site licence</a>.</p></div>
 </div>
-<div class="pay-row"><p class="pay-note">Monthly packs only — pay instantly with secure Stripe Checkout:</p><a class="btn" href="https://buy.stripe.com/14A28tfJj8s55pR7UI4Ja00" target="_blank" rel="noopener">Pay A$129/yr — Single Home</a><a class="btn o" href="https://buy.stripe.com/4gM3cxfJjcIlcSj3Es4Ja01" target="_blank" rel="noopener">Pay A$99/yr per home — Group Licence</a></div>
-<p class="price-note">Prices are in Australian dollars. GST is not charged. Self-serve — no onboarding calls. You can pause or stop at any time — just let us know by email. Purchase orders are welcome.</p>
+<div class="pay-row"><p class="pay-note">Monthly packs only — Request an invoice for a single home or monthly plan. Groups can pay online or request an invoice:</p><a class="btn" href="mailto:hello@luxeyearsco.com?subject=Single%20Home%20Plan%20(A%24149%2Fyear)">Single home: Request invoice</a><a class="btn o" href="mailto:hello@luxeyearsco.com?subject=Monthly%20Home%20Plan%20(A%2479%2Fmonth)">Monthly: Request invoice</a><a class="btn o" href="https://buy.stripe.com/4gM3cxfJjcIlcSj3Es4Ja01" target="_blank" rel="noopener">Groups: Pay A$99/home online</a><a class="btn o" href="mailto:hello@luxeyearsco.com?subject=group&amp;body=group">Groups: Request invoice</a></div>
+<p class="price-note">Already received a quote from us? You’ll keep the price you were quoted. Prices are in Australian dollars. GST is not charged. Self-serve — no onboarding calls. You can pause or stop at any time — just let us know by email. Purchase orders are welcome.</p>
 </div></section>
 
 <section class="soft" id="how"><div class="wrap">
@@ -220,7 +250,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 
 <section id="faq"><div class="wrap">
 <div class="sh"><h2 class="script">A few gentle answers</h2></div>
-<div class="faq"><details><summary>How is this different from the group licence?</summary><p>The <a href="/group-licence/" style="color:var(--purple-d);font-weight:600">group site licence</a> (A$99 per home per year for 2 or more homes, or A$129 for a single home) covers the monthly packs. The Facility Toolkit adds the Outcome 7.1 evidence map and the full set of tick-and-go records, packaged as a self-serve toolkit for one facility.</p></details><details><summary>Does this make our home compliant?</summary><p>No. The toolkit supports your Outcome 7.1 evidence. It does not make a home compliant, and it does not replace your home’s own assessment, care planning or quality processes.</p></details><details><summary>Do we need a call or onboarding session?</summary><p>No. It’s self-serve. Everything arrives by email, and you can ask any question by email too.</p></details><details><summary>Can we try it first?</summary><p>Yes. <a href="/#sample" style="color:var(--purple-d);font-weight:600">Request the free December sample</a> and you’ll receive it by email.</p></details><details><summary>Do you need any resident information?</summary><p>No. Records use initials and room numbers only, and we never ask for resident names or details.</p></details><details><summary>Who is behind it?</summary><p>Luxe Years Co, an Australian business based in Melbourne.</p></details></div>
+<div class="faq"><details><summary>How is this different from the group licence?</summary><p>The <a href="/group-licence/" style="color:var(--purple-d);font-weight:600">group site licence</a> (A$99 per home per year for 2 or more homes, or A$149 per year or A$79 per month for a single home) covers the monthly packs. The Facility Toolkit adds the Outcome 7.1 evidence map and the full set of tick-and-go records, packaged as a self-serve toolkit for one facility.</p></details><details><summary>Does this make our home compliant?</summary><p>No. The toolkit supports your Outcome 7.1 evidence. It does not make a home compliant, and it does not replace your home’s own assessment, care planning or quality processes.</p></details><details><summary>Do we need a call or onboarding session?</summary><p>No. It’s self-serve. Everything arrives by email, and you can ask any question by email too.</p></details><details><summary>Can we try it first?</summary><p>Yes. <a href="/#sample" style="color:var(--purple-d);font-weight:600">Request the free December sample</a> and you’ll receive it by email.</p></details><details><summary>Do you need any resident information?</summary><p>No. Records use initials and room numbers only, and we never ask for resident names or details.</p></details><details><summary>Who is behind it?</summary><p>Luxe Years Co, an Australian business based in Melbourne.</p></details></div>
 <div class="cta" style="justify-content:center;margin-top:34px"><a class="btn" href="mailto:hello@luxeyearsco.com?subject=Facility%20Toolkit%20invoice%20request&amp;body=Hi%20Luxe%20Years%20Co%2C%0A%0AFacility%20name%3A%0APreferred%20billing%20details%3A%0APurchase%20order%20number%20(if%20any)%3A%0A%0APlease%20don%E2%80%99t%20include%20resident%20details.%0A">Request a facility invoice</a><a class="btn o" href="/#sample">Get your free December sample</a></div>
 </div></section>
 </main>

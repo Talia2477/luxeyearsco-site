@@ -109,6 +109,19 @@ footer .script{color:#fff;font-size:34px}footer a{color:#fff}
 .price .pay{margin-top:18px}
 .pay-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:24px}
 .pay-row .pay-note{flex-basis:100%;text-align:center;font-size:15px;margin:0}
+
+/* 2027 price ladder */
+.pg.price-ladder{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1080px;gap:24px}
+.price-ladder .price{display:flex;flex-direction:column;padding:32px 20px;min-width:0}
+.price-ladder .amt{font-size:38px}
+.price-ladder .amt small{font-size:15px}
+.price-ladder .pay{margin-top:auto;padding-top:22px;display:flex;justify-content:center}
+.price-ladder .pay .btn{width:100%;padding:12px 12px;text-align:center;line-height:1.35;font-size:15px}
+@media(max-width:960px){.pg.price-ladder{grid-template-columns:minmax(0,1fr);max-width:480px}}
+.pay-row .btn{text-align:center;max-width:100%}
+
+.price-ladder .group-pay{flex-direction:column;align-items:center;gap:10px}
+.price-ladder a.group-invoice{color:var(--purple-d)!important;font-size:14px;font-weight:600;text-decoration:underline}
 </style>
 <style>
 .skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--ink);color:#fff;padding:12px 18px;border-radius:0 0 12px 0;font-weight:600;text-decoration:none}.skip:focus{left:0}
@@ -126,6 +139,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .steps4{grid-template-columns:repeat(4,1fr)}
 @media(max-width:960px){.steps4{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.steps4{grid-template-columns:1fr}.ptable th,.ptable td{padding:12px 12px;font-size:15px}}
+
+/* 2027 price ladder */
+.pg.price-ladder{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1080px;gap:24px}
+.price-ladder .price{display:flex;flex-direction:column;padding:32px 20px;min-width:0}
+.price-ladder .amt{font-size:38px}
+.price-ladder .amt small{font-size:15px}
+.price-ladder .pay{margin-top:auto;padding-top:22px;display:flex;justify-content:center}
+.price-ladder .pay .btn{width:100%;padding:12px 12px;text-align:center;line-height:1.35;font-size:15px}
+@media(max-width:960px){.pg.price-ladder{grid-template-columns:minmax(0,1fr);max-width:480px}}
+.pay-row .btn{text-align:center;max-width:100%}
+
+.price-ladder .group-pay{flex-direction:column;align-items:center;gap:10px}
+.price-ladder a.group-invoice{color:var(--purple-d)!important;font-size:14px;font-weight:600;text-decoration:underline}
 </style>
 </head>
 <body>
@@ -151,11 +177,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 <main id="main">
 <section class="soft" id="licence"><div class="wrap">
 <div class="sh"><h2 class="script">A site licence for your whole group</h2><p>Your lifestyle teams get a fresh pack each month, with puzzles, reminiscence, gentle movement, simple crafts, Aussie celebrations, and tidy record sheets. You get one clear licence, one yearly invoice, and the same lovely standard in every home.</p></div>
-<div class="pg lp">
-<div class="price f"><span class="tag">Groups</span><h3>Group site licence</h3><div class="amt">A$99<small> /home /year</small></div><p>For 2 or more homes in the same group.</p></div>
-<div class="price"><h3>Single home</h3><div class="amt">A$129<small> /year</small></div><p>Per home, yearly.</p></div>
+<div class="pg price-ladder">
+<div class="price"><span class="tag">Yearly</span><h3>Single home</h3><div class="amt">A$149<small> /year</small></div><p>For one home, billed yearly.</p><div class="pay"><a class="btn" href="mailto:hello@luxeyearsco.com?subject=Single%20Home%20Plan%20(A%24149%2Fyear)">Request invoice</a></div></div>
+<div class="price"><h3>Monthly</h3><div class="amt">A$79<small> /month</small></div><p>For one home, billed monthly.</p><div class="pay"><a class="btn o" href="mailto:hello@luxeyearsco.com?subject=Monthly%20Home%20Plan%20(A%2479%2Fmonth)">Request invoice</a></div></div>
+<div class="price f"><h3>Group (2+ homes)</h3><div class="amt">A$99<small> /home /year</small></div><p>For 2 or more homes in the same group.</p><div class="pay group-pay"><a class="btn o" href="https://buy.stripe.com/4gM3cxfJjcIlcSj3Es4Ja01" target="_blank" rel="noopener">Pay A$99/home online</a><a class="group-invoice" href="mailto:hello@luxeyearsco.com?subject=group&amp;body=group">Or request an invoice</a></div></div>
 </div>
-<p class="price-note">Prices are in Australian dollars. GST is not charged. You can pause or stop at any time — just let us know by email.</p>
+<p class="price-note">Already received a quote from us? You’ll keep the price you were quoted. Prices are in Australian dollars. GST is not charged. You can pause or stop at any time — just let us know by email.</p>
 <div class="cta" style="justify-content:center;margin-top:26px"><a class="btn" href="mailto:hello@luxeyearsco.com?subject=Group%20licence%20invoice%20request&amp;body=Hi%20Luxe%20Years%20Co%2C%0A%0AGroup%20name%3A%0ANumber%20of%20homes%3A%0APreferred%20billing%20details%3A%0APurchase%20order%20number%20(if%20any)%3A%0A%0APlease%20don%E2%80%99t%20include%20resident%20details.%0A">Request a group invoice</a><a class="btn o" href="/#sample">Get your free December sample</a></div>
 </div></section>
 
@@ -186,14 +213,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 <section id="pricing"><div class="wrap">
 <div class="sh"><h2 class="script">Simple pricing</h2></div>
 <table class="ptable">
-<caption>From January 2027. Pay instantly with secure Stripe Checkout, or ask us for a yearly invoice.</caption>
+<caption>From January 2027. Ask us for an invoice, or pay online for a group.</caption>
 <thead><tr><th scope="col">Licence</th><th scope="col">Price</th><th scope="col">Who it’s for</th></tr></thead>
 <tbody>
-<tr><th scope="row">Single home, yearly</th><td>A$129 per year</td><td>One home</td></tr>
+<tr><th scope="row">Single home, yearly</th><td>A$149 per year</td><td>One home</td></tr>
+<tr><th scope="row">Monthly</th><td>A$79 per month</td><td>One home</td></tr>
 <tr><th scope="row">Group site licence</th><td>A$99 per home per year</td><td>2 or more homes in the same group, on one invoice</td></tr>
 </tbody>
 </table>
-<div class="pay-row"><p class="pay-note">Pay instantly with secure Stripe Checkout, or request a yearly invoice below:</p><a class="btn" href="https://buy.stripe.com/14A28tfJj8s55pR7UI4Ja00" target="_blank" rel="noopener">Pay A$129/yr — Single Home</a><a class="btn o" href="https://buy.stripe.com/4gM3cxfJjcIlcSj3Es4Ja01" target="_blank" rel="noopener">Pay A$99/yr per home — Group Licence</a></div>
+<div class="pay-row"><p class="pay-note">Request an invoice for a single home or monthly plan. Groups can pay online or request an invoice:</p><a class="btn" href="mailto:hello@luxeyearsco.com?subject=Single%20Home%20Plan%20(A%24149%2Fyear)">Single home: Request invoice</a><a class="btn o" href="mailto:hello@luxeyearsco.com?subject=Monthly%20Home%20Plan%20(A%2479%2Fmonth)">Monthly: Request invoice</a><a class="btn o" href="https://buy.stripe.com/4gM3cxfJjcIlcSj3Es4Ja01" target="_blank" rel="noopener">Groups: Pay A$99/home online</a><a class="btn o" href="mailto:hello@luxeyearsco.com?subject=group&amp;body=group">Groups: Request invoice</a></div>
 <p class="price-note">Need a licence for a larger group, or a purchase order? Email <a href="mailto:hello@luxeyearsco.com?subject=Group%20licence%20enquiry" style="color:var(--purple-d);font-weight:600">hello@luxeyearsco.com</a> and we’ll make it easy.</p>
 <p class="price-note">Want the Outcome 7.1 evidence map and full record set too? See the <a href="/facility-toolkit/" style="color:var(--purple-d);font-weight:600">Luxe Facility Toolkit</a> — a separate yearly licence for one facility.</p>
 </div></section>
